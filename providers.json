@@ -1,0 +1,7 @@
+[
+  {"provider": "BytePlus", "key": "REPLACE_ME", "usage": "Short text, quick chat"},
+  {"provider": "Hugging Face", "key": "REPLACE_ME", "usage": "Text, images, short videos"},
+  {"provider": "SambaNova", "key": "REPLACE_ME", "usage": "Complex tasks, heavy analysis"},
+  {"provider": "Groq", "key": "REPLACE_ME", "usage": "Lightweight tasks, autocomplete, filtering"},
+  {"provider": "OpenRouter", "key": "REPLACE_ME", "usage": "Aggregated access to multiple models"}
+]
